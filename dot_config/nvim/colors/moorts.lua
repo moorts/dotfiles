@@ -46,7 +46,7 @@ Color.new('noir_7',      '#535353')
 Color.new('noir_8',      '#323232')
 Color.new('noir_9',      '#212121')
 
--- Group.new("Background", colors.background)
+--Group.new("Background", colors.background)
 Group.new("Foreground", colors.foreground)
 
 -- Doc Comments should be bright red!
@@ -73,7 +73,7 @@ Group.new("Float", colors.literals)
 Group.new("@character", colors.literals)
 Group.new("Character", colors.literals)
 
-Group.new("Normal", colors.foreground, nil)
+Group.new("Normal", colors.foreground, colors.background)
 Group.new("NonText", colors.non_text, colors.background, styles.bold)
 Group.new("SignColumn", colors.noir_5, colors.background)
 Group.new("LineNr", colors.line_nr, colors.bars)
