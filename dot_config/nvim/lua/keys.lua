@@ -23,4 +23,5 @@ keyset('n', 'gd', vim.lsp.buf.definition)
 
 -- Execute Code
 keyset('n', '<leader>cp', '<cmd>!python %<cr>')
+keyset('n', '<leader>cg', '<cmd>!GoRun<cr>')
 keyset('n', '<leader>cs', '<cmd>!sage %<cr>')
